@@ -1,0 +1,7 @@
+event_id,timestamp,service,latency_ms,payload_bytes,status_code
+sample-001,2026-12-15T12:00:00Z,checkout,185,3150,200
+sample-002,2026-12-15T12:04:00Z,search,2200,9800,503
+sample-003,2026-12-15T12:05:00Z,catalog,87,18200,200
+sample-003,2026-12-15T12:05:00Z,catalog,87,18200,200
+sample-004,2026-12-15T12:07:00Z,identity,-1,1500,200
+sample-005,2026-12-15T12:09:00Z,identity,63,1600,200

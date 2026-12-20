@@ -1,0 +1,1629 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-20T01:51:16+00:00",
+  "services": [
+    {
+      "service": "catalog",
+      "events": 376,
+      "anomalies": 29,
+      "avg_latency": 101.4,
+      "errors": 14
+    },
+    {
+      "service": "checkout",
+      "events": 376,
+      "anomalies": 24,
+      "avg_latency": 234.0,
+      "errors": 7
+    },
+    {
+      "service": "identity",
+      "events": 376,
+      "anomalies": 23,
+      "avg_latency": 81.2,
+      "errors": 6
+    },
+    {
+      "service": "search",
+      "events": 376,
+      "anomalies": 28,
+      "avg_latency": 151.1,
+      "errors": 9
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-12-01",
+      "service": "catalog",
+      "events": 27,
+      "anomalies": 1,
+      "avg_latency": 118.9
+    },
+    {
+      "day": "2026-12-01",
+      "service": "checkout",
+      "events": 25,
+      "anomalies": 4,
+      "avg_latency": 320.2
+    },
+    {
+      "day": "2026-12-01",
+      "service": "identity",
+      "events": 37,
+      "anomalies": 2,
+      "avg_latency": 67.4
+    },
+    {
+      "day": "2026-12-01",
+      "service": "search",
+      "events": 29,
+      "anomalies": 2,
+      "avg_latency": 170.3
+    },
+    {
+      "day": "2026-12-02",
+      "service": "catalog",
+      "events": 27,
+      "anomalies": 0,
+      "avg_latency": 85.6
+    },
+    {
+      "day": "2026-12-02",
+      "service": "checkout",
+      "events": 26,
+      "anomalies": 2,
+      "avg_latency": 260.2
+    },
+    {
+      "day": "2026-12-02",
+      "service": "identity",
+      "events": 20,
+      "anomalies": 2,
+      "avg_latency": 79.7
+    },
+    {
+      "day": "2026-12-02",
+      "service": "search",
+      "events": 21,
+      "anomalies": 3,
+      "avg_latency": 194.7
+    },
+    {
+      "day": "2026-12-03",
+      "service": "catalog",
+      "events": 19,
+      "anomalies": 3,
+      "avg_latency": 188.3
+    },
+    {
+      "day": "2026-12-03",
+      "service": "checkout",
+      "events": 26,
+      "anomalies": 1,
+      "avg_latency": 191.0
+    },
+    {
+      "day": "2026-12-03",
+      "service": "identity",
+      "events": 34,
+      "anomalies": 1,
+      "avg_latency": 82.0
+    },
+    {
+      "day": "2026-12-03",
+      "service": "search",
+      "events": 31,
+      "anomalies": 0,
+      "avg_latency": 120.3
+    },
+    {
+      "day": "2026-12-04",
+      "service": "catalog",
+      "events": 21,
+      "anomalies": 4,
+      "avg_latency": 107.5
+    },
+    {
+      "day": "2026-12-04",
+      "service": "checkout",
+      "events": 32,
+      "anomalies": 1,
+      "avg_latency": 232.7
+    },
+    {
+      "day": "2026-12-04",
+      "service": "identity",
+      "events": 28,
+      "anomalies": 2,
+      "avg_latency": 89.4
+    },
+    {
+      "day": "2026-12-04",
+      "service": "search",
+      "events": 22,
+      "anomalies": 1,
+      "avg_latency": 178.3
+    },
+    {
+      "day": "2026-12-05",
+      "service": "catalog",
+      "events": 27,
+      "anomalies": 4,
+      "avg_latency": 92.8
+    },
+    {
+      "day": "2026-12-05",
+      "service": "checkout",
+      "events": 26,
+      "anomalies": 2,
+      "avg_latency": 294.7
+    },
+    {
+      "day": "2026-12-05",
+      "service": "identity",
+      "events": 24,
+      "anomalies": 0,
+      "avg_latency": 66.2
+    },
+    {
+      "day": "2026-12-05",
+      "service": "search",
+      "events": 13,
+      "anomalies": 1,
+      "avg_latency": 119.2
+    },
+    {
+      "day": "2026-12-06",
+      "service": "catalog",
+      "events": 28,
+      "anomalies": 1,
+      "avg_latency": 83.9
+    },
+    {
+      "day": "2026-12-06",
+      "service": "checkout",
+      "events": 26,
+      "anomalies": 2,
+      "avg_latency": 188.7
+    },
+    {
+      "day": "2026-12-06",
+      "service": "identity",
+      "events": 24,
+      "anomalies": 1,
+      "avg_latency": 61.0
+    },
+    {
+      "day": "2026-12-06",
+      "service": "search",
+      "events": 32,
+      "anomalies": 2,
+      "avg_latency": 211.8
+    },
+    {
+      "day": "2026-12-07",
+      "service": "catalog",
+      "events": 37,
+      "anomalies": 2,
+      "avg_latency": 84.1
+    },
+    {
+      "day": "2026-12-07",
+      "service": "checkout",
+      "events": 15,
+      "anomalies": 0,
+      "avg_latency": 197.2
+    },
+    {
+      "day": "2026-12-07",
+      "service": "identity",
+      "events": 23,
+      "anomalies": 4,
+      "avg_latency": 99.3
+    },
+    {
+      "day": "2026-12-07",
+      "service": "search",
+      "events": 24,
+      "anomalies": 4,
+      "avg_latency": 137.7
+    },
+    {
+      "day": "2026-12-08",
+      "service": "catalog",
+      "events": 31,
+      "anomalies": 1,
+      "avg_latency": 128.8
+    },
+    {
+      "day": "2026-12-08",
+      "service": "checkout",
+      "events": 27,
+      "anomalies": 1,
+      "avg_latency": 180.3
+    },
+    {
+      "day": "2026-12-08",
+      "service": "identity",
+      "events": 24,
+      "anomalies": 1,
+      "avg_latency": 81.3
+    },
+    {
+      "day": "2026-12-08",
+      "service": "search",
+      "events": 27,
+      "anomalies": 2,
+      "avg_latency": 140.3
+    },
+    {
+      "day": "2026-12-09",
+      "service": "catalog",
+      "events": 22,
+      "anomalies": 1,
+      "avg_latency": 86.0
+    },
+    {
+      "day": "2026-12-09",
+      "service": "checkout",
+      "events": 35,
+      "anomalies": 3,
+      "avg_latency": 267.7
+    },
+    {
+      "day": "2026-12-09",
+      "service": "identity",
+      "events": 26,
+      "anomalies": 1,
+      "avg_latency": 83.8
+    },
+    {
+      "day": "2026-12-09",
+      "service": "search",
+      "events": 20,
+      "anomalies": 2,
+      "avg_latency": 181.1
+    },
+    {
+      "day": "2026-12-10",
+      "service": "catalog",
+      "events": 25,
+      "anomalies": 1,
+      "avg_latency": 82.8
+    },
+    {
+      "day": "2026-12-10",
+      "service": "checkout",
+      "events": 31,
+      "anomalies": 3,
+      "avg_latency": 316.1
+    },
+    {
+      "day": "2026-12-10",
+      "service": "identity",
+      "events": 23,
+      "anomalies": 3,
+      "avg_latency": 120.6
+    },
+    {
+      "day": "2026-12-10",
+      "service": "search",
+      "events": 33,
+      "anomalies": 3,
+      "avg_latency": 140.6
+    },
+    {
+      "day": "2026-12-11",
+      "service": "catalog",
+      "events": 28,
+      "anomalies": 2,
+      "avg_latency": 85.7
+    },
+    {
+      "day": "2026-12-11",
+      "service": "checkout",
+      "events": 26,
+      "anomalies": 1,
+      "avg_latency": 230.7
+    },
+    {
+      "day": "2026-12-11",
+      "service": "identity",
+      "events": 23,
+      "anomalies": 1,
+      "avg_latency": 67.8
+    },
+    {
+      "day": "2026-12-11",
+      "service": "search",
+      "events": 36,
+      "anomalies": 2,
+      "avg_latency": 126.7
+    },
+    {
+      "day": "2026-12-12",
+      "service": "catalog",
+      "events": 38,
+      "anomalies": 3,
+      "avg_latency": 84.8
+    },
+    {
+      "day": "2026-12-12",
+      "service": "checkout",
+      "events": 28,
+      "anomalies": 0,
+      "avg_latency": 181.9
+    },
+    {
+      "day": "2026-12-12",
+      "service": "identity",
+      "events": 34,
+      "anomalies": 2,
+      "avg_latency": 97.0
+    },
+    {
+      "day": "2026-12-12",
+      "service": "search",
+      "events": 33,
+      "anomalies": 2,
+      "avg_latency": 129.0
+    },
+    {
+      "day": "2026-12-13",
+      "service": "catalog",
+      "events": 29,
+      "anomalies": 4,
+      "avg_latency": 115.3
+    },
+    {
+      "day": "2026-12-13",
+      "service": "checkout",
+      "events": 26,
+      "anomalies": 2,
+      "avg_latency": 186.4
+    },
+    {
+      "day": "2026-12-13",
+      "service": "identity",
+      "events": 26,
+      "anomalies": 1,
+      "avg_latency": 65.9
+    },
+    {
+      "day": "2026-12-13",
+      "service": "search",
+      "events": 26,
+      "anomalies": 3,
+      "avg_latency": 122.2
+    },
+    {
+      "day": "2026-12-14",
+      "service": "catalog",
+      "events": 17,
+      "anomalies": 2,
+      "avg_latency": 110.1
+    },
+    {
+      "day": "2026-12-14",
+      "service": "checkout",
+      "events": 27,
+      "anomalies": 2,
+      "avg_latency": 196.1
+    },
+    {
+      "day": "2026-12-14",
+      "service": "identity",
+      "events": 30,
+      "anomalies": 2,
+      "avg_latency": 77.8
+    },
+    {
+      "day": "2026-12-14",
+      "service": "search",
+      "events": 29,
+      "anomalies": 1,
+      "avg_latency": 153.8
+    }
+  ],
+  "anomalies": [
+    {
+      "event_id": "evt-01475",
+      "timestamp": "2026-12-09T05:54:00+00:00",
+      "service": "identity",
+      "latency_ms": 411.25,
+      "payload_bytes": 1783,
+      "status_code": 503,
+      "anomaly_score": 0.22506333789644695,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01451",
+      "timestamp": "2026-12-08T15:14:00+00:00",
+      "service": "identity",
+      "latency_ms": 448.77,
+      "payload_bytes": 1746,
+      "status_code": 503,
+      "anomaly_score": 0.22401498564369626,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01499",
+      "timestamp": "2026-12-14T02:09:00+00:00",
+      "service": "identity",
+      "latency_ms": 416.71,
+      "payload_bytes": 1364,
+      "status_code": 503,
+      "anomaly_score": 0.22325959565177056,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01463",
+      "timestamp": "2026-12-10T21:34:00+00:00",
+      "service": "identity",
+      "latency_ms": 413.7,
+      "payload_bytes": 2260,
+      "status_code": 503,
+      "anomaly_score": 0.2226775680836942,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01487",
+      "timestamp": "2026-12-02T13:44:00+00:00",
+      "service": "identity",
+      "latency_ms": 419.16,
+      "payload_bytes": 1159,
+      "status_code": 503,
+      "anomaly_score": 0.22231890420923606,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01445",
+      "timestamp": "2026-12-08T06:54:00+00:00",
+      "service": "catalog",
+      "latency_ms": 680.75,
+      "payload_bytes": 12866,
+      "status_code": 503,
+      "anomaly_score": 0.20508384046995265,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01461",
+      "timestamp": "2026-12-13T01:32:00+00:00",
+      "service": "catalog",
+      "latency_ms": 951.0,
+      "payload_bytes": 13048,
+      "status_code": 503,
+      "anomaly_score": 0.20508384046995265,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01457",
+      "timestamp": "2026-12-03T07:24:00+00:00",
+      "service": "catalog",
+      "latency_ms": 556.08,
+      "payload_bytes": 13311,
+      "status_code": 503,
+      "anomaly_score": 0.20400584529665888,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-00975",
+      "timestamp": "2026-12-07T18:15:00+00:00",
+      "service": "identity",
+      "latency_ms": 73.89,
+      "payload_bytes": 774,
+      "status_code": 503,
+      "anomaly_score": 0.20155535356259657,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-01481",
+      "timestamp": "2026-12-03T22:09:00+00:00",
+      "service": "catalog",
+      "latency_ms": 534.94,
+      "payload_bytes": 24045,
+      "status_code": 503,
+      "anomaly_score": 0.2011544018673469,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01469",
+      "timestamp": "2026-12-04T15:35:00+00:00",
+      "service": "catalog",
+      "latency_ms": 526.26,
+      "payload_bytes": 16066,
+      "status_code": 503,
+      "anomaly_score": 0.20071470088501475,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-00052",
+      "timestamp": "2026-12-06T02:25:00+00:00",
+      "service": "checkout",
+      "latency_ms": 109.18,
+      "payload_bytes": 4131,
+      "status_code": 503,
+      "anomaly_score": 0.19868207296582763,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-01493",
+      "timestamp": "2026-12-05T15:08:00+00:00",
+      "service": "catalog",
+      "latency_ms": 375.34,
+      "payload_bytes": 18868,
+      "status_code": 503,
+      "anomaly_score": 0.19786056556416098,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01478",
+      "timestamp": "2026-12-07T10:17:00+00:00",
+      "service": "search",
+      "latency_ms": 629.44,
+      "payload_bytes": 14681,
+      "status_code": 503,
+      "anomaly_score": 0.1946423791637486,
+      "is_anomaly": 1,
+      "signal": "High latency / Large payload / Server error"
+    },
+    {
+      "event_id": "evt-01484",
+      "timestamp": "2026-12-01T14:21:00+00:00",
+      "service": "checkout",
+      "latency_ms": 1328.67,
+      "payload_bytes": 4085,
+      "status_code": 503,
+      "anomaly_score": 0.1941158471147848,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01496",
+      "timestamp": "2026-12-11T19:58:00+00:00",
+      "service": "checkout",
+      "latency_ms": 1295.63,
+      "payload_bytes": 2161,
+      "status_code": 503,
+      "anomaly_score": 0.18682406073554125,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01460",
+      "timestamp": "2026-12-01T18:44:00+00:00",
+      "service": "checkout",
+      "latency_ms": 1589.49,
+      "payload_bytes": 2374,
+      "status_code": 503,
+      "anomaly_score": 0.18635625847703818,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01458",
+      "timestamp": "2026-12-06T06:16:00+00:00",
+      "service": "search",
+      "latency_ms": 1560.6,
+      "payload_bytes": 5966,
+      "status_code": 503,
+      "anomaly_score": 0.1856412431456299,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01472",
+      "timestamp": "2026-12-01T18:31:00+00:00",
+      "service": "checkout",
+      "latency_ms": 1058.68,
+      "payload_bytes": 2734,
+      "status_code": 503,
+      "anomaly_score": 0.18315160996558177,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01448",
+      "timestamp": "2026-12-05T04:38:00+00:00",
+      "service": "checkout",
+      "latency_ms": 937.23,
+      "payload_bytes": 2870,
+      "status_code": 503,
+      "anomaly_score": 0.17948677355350373,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01442",
+      "timestamp": "2026-12-01T00:24:00+00:00",
+      "service": "search",
+      "latency_ms": 924.07,
+      "payload_bytes": 7142,
+      "status_code": 503,
+      "anomaly_score": 0.17792773963153263,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01490",
+      "timestamp": "2026-12-01T11:59:00+00:00",
+      "service": "search",
+      "latency_ms": 560.14,
+      "payload_bytes": 10499,
+      "status_code": 503,
+      "anomaly_score": 0.17579602218833634,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01466",
+      "timestamp": "2026-12-14T11:13:00+00:00",
+      "service": "search",
+      "latency_ms": 800.73,
+      "payload_bytes": 10045,
+      "status_code": 503,
+      "anomaly_score": 0.17025617847139352,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01454",
+      "timestamp": "2026-12-08T00:31:00+00:00",
+      "service": "search",
+      "latency_ms": 745.43,
+      "payload_bytes": 9419,
+      "status_code": 503,
+      "anomaly_score": 0.16642464486430664,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-01502",
+      "timestamp": "2026-12-10T22:20:00+00:00",
+      "service": "search",
+      "latency_ms": 797.65,
+      "payload_bytes": 8812,
+      "status_code": 503,
+      "anomaly_score": 0.16437101197664383,
+      "is_anomaly": 1,
+      "signal": "High latency / Server error"
+    },
+    {
+      "event_id": "evt-00076",
+      "timestamp": "2026-12-13T03:02:00+00:00",
+      "service": "checkout",
+      "latency_ms": 221.24,
+      "payload_bytes": 4071,
+      "status_code": 503,
+      "anomaly_score": 0.15717895482548216,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00381",
+      "timestamp": "2026-12-14T14:10:00+00:00",
+      "service": "catalog",
+      "latency_ms": 110.32,
+      "payload_bytes": 16472,
+      "status_code": 503,
+      "anomaly_score": 0.1491674050365407,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00886",
+      "timestamp": "2026-12-10T14:05:00+00:00",
+      "service": "search",
+      "latency_ms": 154.31,
+      "payload_bytes": 7772,
+      "status_code": 503,
+      "anomaly_score": 0.1471707172784933,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00749",
+      "timestamp": "2026-12-05T12:39:00+00:00",
+      "service": "catalog",
+      "latency_ms": 96.11,
+      "payload_bytes": 15319,
+      "status_code": 503,
+      "anomaly_score": 0.14168391872276787,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00530",
+      "timestamp": "2026-12-12T07:40:00+00:00",
+      "service": "search",
+      "latency_ms": 134.52,
+      "payload_bytes": 8203,
+      "status_code": 503,
+      "anomaly_score": 0.13916234993803145,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-01429",
+      "timestamp": "2026-12-09T16:27:00+00:00",
+      "service": "catalog",
+      "latency_ms": 87.55,
+      "payload_bytes": 13477,
+      "status_code": 503,
+      "anomaly_score": 0.13890402116956801,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00981",
+      "timestamp": "2026-12-10T08:06:00+00:00",
+      "service": "catalog",
+      "latency_ms": 90.65,
+      "payload_bytes": 16363,
+      "status_code": 503,
+      "anomaly_score": 0.1349046889007236,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00025",
+      "timestamp": "2026-12-05T10:16:00+00:00",
+      "service": "catalog",
+      "latency_ms": 76.22,
+      "payload_bytes": 19629,
+      "status_code": 503,
+      "anomaly_score": 0.13361698877703476,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00829",
+      "timestamp": "2026-12-11T21:34:00+00:00",
+      "service": "catalog",
+      "latency_ms": 86.31,
+      "payload_bytes": 20045,
+      "status_code": 503,
+      "anomaly_score": 0.13308680468145762,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00835",
+      "timestamp": "2026-12-04T14:05:00+00:00",
+      "service": "identity",
+      "latency_ms": 26.21,
+      "payload_bytes": 1053,
+      "status_code": 200,
+      "anomaly_score": 0.1289150325434365,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00053",
+      "timestamp": "2026-12-05T16:36:00+00:00",
+      "service": "catalog",
+      "latency_ms": 75.71,
+      "payload_bytes": 19069,
+      "status_code": 503,
+      "anomaly_score": 0.1286204199683909,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00617",
+      "timestamp": "2026-12-11T05:39:00+00:00",
+      "service": "catalog",
+      "latency_ms": 64.54,
+      "payload_bytes": 20146,
+      "status_code": 503,
+      "anomaly_score": 0.114745517640789,
+      "is_anomaly": 1,
+      "signal": "Server error"
+    },
+    {
+      "event_id": "evt-00049",
+      "timestamp": "2026-12-01T10:03:00+00:00",
+      "service": "catalog",
+      "latency_ms": 37.61,
+      "payload_bytes": 11688,
+      "status_code": 200,
+      "anomaly_score": 0.10568296289796653,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01204",
+      "timestamp": "2026-12-02T00:26:00+00:00",
+      "service": "checkout",
+      "latency_ms": 136.0,
+      "payload_bytes": 1064,
+      "status_code": 200,
+      "anomaly_score": 0.10376810425445904,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00904",
+      "timestamp": "2026-12-03T10:09:00+00:00",
+      "service": "checkout",
+      "latency_ms": 141.51,
+      "payload_bytes": 1078,
+      "status_code": 200,
+      "anomaly_score": 0.09629900724082074,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01002",
+      "timestamp": "2026-12-02T13:11:00+00:00",
+      "service": "search",
+      "latency_ms": 113.26,
+      "payload_bytes": 2704,
+      "status_code": 200,
+      "anomaly_score": 0.09136894452766564,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00293",
+      "timestamp": "2026-12-12T12:05:00+00:00",
+      "service": "catalog",
+      "latency_ms": 86.53,
+      "payload_bytes": 5200,
+      "status_code": 200,
+      "anomaly_score": 0.08335356884935208,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00118",
+      "timestamp": "2026-12-11T08:02:00+00:00",
+      "service": "search",
+      "latency_ms": 45.09,
+      "payload_bytes": 7940,
+      "status_code": 200,
+      "anomaly_score": 0.08172915092786837,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00557",
+      "timestamp": "2026-12-04T22:44:00+00:00",
+      "service": "catalog",
+      "latency_ms": 84.92,
+      "payload_bytes": 7313,
+      "status_code": 200,
+      "anomaly_score": 0.08120604912197993,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00684",
+      "timestamp": "2026-12-13T17:56:00+00:00",
+      "service": "checkout",
+      "latency_ms": 153.41,
+      "payload_bytes": 1424,
+      "status_code": 200,
+      "anomaly_score": 0.07679586925006843,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01491",
+      "timestamp": "2026-12-12T03:51:00+00:00",
+      "service": "identity",
+      "latency_ms": 648.36,
+      "payload_bytes": 2368,
+      "status_code": 200,
+      "anomaly_score": 0.07466856795386623,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00333",
+      "timestamp": "2026-12-04T02:55:00+00:00",
+      "service": "catalog",
+      "latency_ms": 40.06,
+      "payload_bytes": 18167,
+      "status_code": 200,
+      "anomaly_score": 0.07147791313113072,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00239",
+      "timestamp": "2026-12-14T06:38:00+00:00",
+      "service": "identity",
+      "latency_ms": 77.21,
+      "payload_bytes": 711,
+      "status_code": 200,
+      "anomaly_score": 0.0685665097544268,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01122",
+      "timestamp": "2026-12-02T15:57:00+00:00",
+      "service": "search",
+      "latency_ms": 56.64,
+      "payload_bytes": 12489,
+      "status_code": 200,
+      "anomaly_score": 0.06615701784045636,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01102",
+      "timestamp": "2026-12-10T20:29:00+00:00",
+      "service": "search",
+      "latency_ms": 79.12,
+      "payload_bytes": 5372,
+      "status_code": 200,
+      "anomaly_score": 0.06370654771255035,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00077",
+      "timestamp": "2026-12-04T12:53:00+00:00",
+      "service": "catalog",
+      "latency_ms": 97.91,
+      "payload_bytes": 7779,
+      "status_code": 200,
+      "anomaly_score": 0.06107438789742825,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00059",
+      "timestamp": "2026-12-01T03:31:00+00:00",
+      "service": "identity",
+      "latency_ms": 99.1,
+      "payload_bytes": 1040,
+      "status_code": 200,
+      "anomaly_score": 0.060825170880656754,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00355",
+      "timestamp": "2026-12-02T10:32:00+00:00",
+      "service": "identity",
+      "latency_ms": 32.43,
+      "payload_bytes": 1672,
+      "status_code": 200,
+      "anomaly_score": 0.059858699269997984,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00790",
+      "timestamp": "2026-12-13T12:49:00+00:00",
+      "service": "search",
+      "latency_ms": 65.44,
+      "payload_bytes": 7886,
+      "status_code": 201,
+      "anomaly_score": 0.058126027283305404,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01470",
+      "timestamp": "2026-12-04T12:55:00+00:00",
+      "service": "search",
+      "latency_ms": 1171.44,
+      "payload_bytes": 6086,
+      "status_code": 200,
+      "anomaly_score": 0.05415483004250088,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00217",
+      "timestamp": "2026-12-06T03:22:00+00:00",
+      "service": "catalog",
+      "latency_ms": 90.66,
+      "payload_bytes": 7833,
+      "status_code": 200,
+      "anomaly_score": 0.04942937240756473,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00490",
+      "timestamp": "2026-12-07T00:18:00+00:00",
+      "service": "search",
+      "latency_ms": 72.58,
+      "payload_bytes": 7351,
+      "status_code": 200,
+      "anomaly_score": 0.04712061260350464,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00414",
+      "timestamp": "2026-12-07T06:26:00+00:00",
+      "service": "search",
+      "latency_ms": 65.18,
+      "payload_bytes": 12500,
+      "status_code": 200,
+      "anomaly_score": 0.04608793466163574,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01485",
+      "timestamp": "2026-12-03T23:37:00+00:00",
+      "service": "catalog",
+      "latency_ms": 1161.6,
+      "payload_bytes": 25309,
+      "status_code": 200,
+      "anomaly_score": 0.04576529302671695,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01467",
+      "timestamp": "2026-12-03T20:01:00+00:00",
+      "service": "identity",
+      "latency_ms": 759.0,
+      "payload_bytes": 1316,
+      "status_code": 200,
+      "anomaly_score": 0.042686786727357706,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00972",
+      "timestamp": "2026-12-08T15:02:00+00:00",
+      "service": "checkout",
+      "latency_ms": 97.12,
+      "payload_bytes": 2410,
+      "status_code": 200,
+      "anomaly_score": 0.0425700895185257,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01136",
+      "timestamp": "2026-12-10T06:06:00+00:00",
+      "service": "checkout",
+      "latency_ms": 157.73,
+      "payload_bytes": 1570,
+      "status_code": 200,
+      "anomaly_score": 0.041764722021232825,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01105",
+      "timestamp": "2026-12-12T18:01:00+00:00",
+      "service": "catalog",
+      "latency_ms": 47.01,
+      "payload_bytes": 23887,
+      "status_code": 200,
+      "anomaly_score": 0.039893911335744714,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01479",
+      "timestamp": "2026-12-04T16:25:00+00:00",
+      "service": "identity",
+      "latency_ms": 783.24,
+      "payload_bytes": 1321,
+      "status_code": 200,
+      "anomaly_score": 0.03862771895360084,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01210",
+      "timestamp": "2026-12-07T06:14:00+00:00",
+      "service": "search",
+      "latency_ms": 123.12,
+      "payload_bytes": 4253,
+      "status_code": 200,
+      "anomaly_score": 0.03571459433275059,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00072",
+      "timestamp": "2026-12-09T06:58:00+00:00",
+      "service": "checkout",
+      "latency_ms": 91.96,
+      "payload_bytes": 2705,
+      "status_code": 200,
+      "anomaly_score": 0.03557092715249355,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00807",
+      "timestamp": "2026-12-11T16:09:00+00:00",
+      "service": "identity",
+      "latency_ms": 40.54,
+      "payload_bytes": 2393,
+      "status_code": 404,
+      "anomaly_score": 0.03473263081967526,
+      "is_anomaly": 1,
+      "signal": "Large payload"
+    },
+    {
+      "event_id": "evt-00402",
+      "timestamp": "2026-12-11T19:53:00+00:00",
+      "service": "search",
+      "latency_ms": 117.88,
+      "payload_bytes": 4309,
+      "status_code": 200,
+      "anomaly_score": 0.033776028202096575,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00005",
+      "timestamp": "2026-12-07T21:26:00+00:00",
+      "service": "catalog",
+      "latency_ms": 113.41,
+      "payload_bytes": 9202,
+      "status_code": 200,
+      "anomaly_score": 0.03339791794492686,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01488",
+      "timestamp": "2026-12-05T05:19:00+00:00",
+      "service": "checkout",
+      "latency_ms": 2339.64,
+      "payload_bytes": 3978,
+      "status_code": 200,
+      "anomaly_score": 0.030839011186406085,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01464",
+      "timestamp": "2026-12-04T05:21:00+00:00",
+      "service": "checkout",
+      "latency_ms": 1790.52,
+      "payload_bytes": 2741,
+      "status_code": 200,
+      "anomaly_score": 0.029371731390137823,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00523",
+      "timestamp": "2026-12-01T09:33:00+00:00",
+      "service": "identity",
+      "latency_ms": 37.05,
+      "payload_bytes": 1972,
+      "status_code": 200,
+      "anomaly_score": 0.02875105188552407,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01452",
+      "timestamp": "2026-12-10T15:18:00+00:00",
+      "service": "checkout",
+      "latency_ms": 2364.72,
+      "payload_bytes": 2659,
+      "status_code": 200,
+      "anomaly_score": 0.0286554868678629,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01503",
+      "timestamp": "2026-12-12T19:48:00+00:00",
+      "service": "identity",
+      "latency_ms": 586.08,
+      "payload_bytes": 1373,
+      "status_code": 200,
+      "anomaly_score": 0.027050850181799646,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01476",
+      "timestamp": "2026-12-10T17:14:00+00:00",
+      "service": "checkout",
+      "latency_ms": 2129.88,
+      "payload_bytes": 3794,
+      "status_code": 200,
+      "anomaly_score": 0.022347280527746483,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00934",
+      "timestamp": "2026-12-13T00:43:00+00:00",
+      "service": "search",
+      "latency_ms": 66.28,
+      "payload_bytes": 10294,
+      "status_code": 200,
+      "anomaly_score": 0.020535275441315726,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01494",
+      "timestamp": "2026-12-09T20:19:00+00:00",
+      "service": "search",
+      "latency_ms": 1323.84,
+      "payload_bytes": 11160,
+      "status_code": 200,
+      "anomaly_score": 0.019872727302340354,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00573",
+      "timestamp": "2026-12-13T05:24:00+00:00",
+      "service": "catalog",
+      "latency_ms": 121.73,
+      "payload_bytes": 12316,
+      "status_code": 200,
+      "anomaly_score": 0.019821241594980332,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00759",
+      "timestamp": "2026-12-10T16:59:00+00:00",
+      "service": "identity",
+      "latency_ms": 35.69,
+      "payload_bytes": 1655,
+      "status_code": 200,
+      "anomaly_score": 0.019517072956126813,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01497",
+      "timestamp": "2026-12-14T08:38:00+00:00",
+      "service": "catalog",
+      "latency_ms": 566.76,
+      "payload_bytes": 14732,
+      "status_code": 200,
+      "anomaly_score": 0.01888948764104792,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00390",
+      "timestamp": "2026-12-05T23:01:00+00:00",
+      "service": "search",
+      "latency_ms": 92.84,
+      "payload_bytes": 5197,
+      "status_code": 200,
+      "anomaly_score": 0.01748058771828309,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01023",
+      "timestamp": "2026-12-13T01:12:00+00:00",
+      "service": "identity",
+      "latency_ms": 36.11,
+      "payload_bytes": 1805,
+      "status_code": 200,
+      "anomaly_score": 0.01744271792671792,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00326",
+      "timestamp": "2026-12-09T23:38:00+00:00",
+      "service": "search",
+      "latency_ms": 70.14,
+      "payload_bytes": 10993,
+      "status_code": 200,
+      "anomaly_score": 0.01722573531720606,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01500",
+      "timestamp": "2026-12-09T19:48:00+00:00",
+      "service": "checkout",
+      "latency_ms": 2993.76,
+      "payload_bytes": 3372,
+      "status_code": 200,
+      "anomaly_score": 0.01664776916312749,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00676",
+      "timestamp": "2026-12-01T08:48:00+00:00",
+      "service": "checkout",
+      "latency_ms": 96.39,
+      "payload_bytes": 2669,
+      "status_code": 200,
+      "anomaly_score": 0.015623940296708327,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01198",
+      "timestamp": "2026-12-08T17:13:00+00:00",
+      "service": "search",
+      "latency_ms": 77.03,
+      "payload_bytes": 6622,
+      "status_code": 200,
+      "anomaly_score": 0.014587345001900398,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01443",
+      "timestamp": "2026-12-07T10:12:00+00:00",
+      "service": "identity",
+      "latency_ms": 890.04,
+      "payload_bytes": 1906,
+      "status_code": 200,
+      "anomaly_score": 0.014547893638250375,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00885",
+      "timestamp": "2026-12-13T21:23:00+00:00",
+      "service": "catalog",
+      "latency_ms": 110.81,
+      "payload_bytes": 29375,
+      "status_code": 200,
+      "anomaly_score": 0.013170967273439138,
+      "is_anomaly": 1,
+      "signal": "Large payload"
+    },
+    {
+      "event_id": "evt-00897",
+      "timestamp": "2026-12-13T19:20:00+00:00",
+      "service": "catalog",
+      "latency_ms": 46.08,
+      "payload_bytes": 17674,
+      "status_code": 200,
+      "anomaly_score": 0.012355507996631543,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00172",
+      "timestamp": "2026-12-09T08:15:00+00:00",
+      "service": "checkout",
+      "latency_ms": 280.0,
+      "payload_bytes": 1894,
+      "status_code": 200,
+      "anomaly_score": 0.009303983656496206,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-00883",
+      "timestamp": "2026-12-07T21:29:00+00:00",
+      "service": "identity",
+      "latency_ms": 55.08,
+      "payload_bytes": 774,
+      "status_code": 200,
+      "anomaly_score": 0.008375356851048954,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00974",
+      "timestamp": "2026-12-12T22:29:00+00:00",
+      "service": "search",
+      "latency_ms": 174.25,
+      "payload_bytes": 5502,
+      "status_code": 200,
+      "anomaly_score": 0.008267663459972319,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00391",
+      "timestamp": "2026-12-06T01:09:00+00:00",
+      "service": "identity",
+      "latency_ms": 103.08,
+      "payload_bytes": 1523,
+      "status_code": 200,
+      "anomaly_score": 0.007796724015557865,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01108",
+      "timestamp": "2026-12-06T09:32:00+00:00",
+      "service": "checkout",
+      "latency_ms": 107.89,
+      "payload_bytes": 3748,
+      "status_code": 200,
+      "anomaly_score": 0.007789418125440872,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-01440",
+      "timestamp": "2026-12-02T05:48:00+00:00",
+      "service": "checkout",
+      "latency_ms": 2112.72,
+      "payload_bytes": 3302,
+      "status_code": 200,
+      "anomaly_score": 0.007688785756420402,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01455",
+      "timestamp": "2026-12-10T21:50:00+00:00",
+      "service": "identity",
+      "latency_ms": 956.28,
+      "payload_bytes": 1531,
+      "status_code": 200,
+      "anomaly_score": 0.006660936933562955,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01482",
+      "timestamp": "2026-12-02T04:21:00+00:00",
+      "service": "search",
+      "latency_ms": 1604.76,
+      "payload_bytes": 8624,
+      "status_code": 200,
+      "anomaly_score": 0.006338258703655675,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01446",
+      "timestamp": "2026-12-06T11:05:00+00:00",
+      "service": "search",
+      "latency_ms": 1437.6,
+      "payload_bytes": 9689,
+      "status_code": 200,
+      "anomaly_score": 0.004759283676457615,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01080",
+      "timestamp": "2026-12-14T03:11:00+00:00",
+      "service": "checkout",
+      "latency_ms": 160.02,
+      "payload_bytes": 1695,
+      "status_code": 200,
+      "anomaly_score": 0.004222511763395387,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00462",
+      "timestamp": "2026-12-13T03:30:00+00:00",
+      "service": "search",
+      "latency_ms": 73.38,
+      "payload_bytes": 9539,
+      "status_code": 200,
+      "anomaly_score": 0.0030992634527177154,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    },
+    {
+      "event_id": "evt-00916",
+      "timestamp": "2026-12-14T22:58:00+00:00",
+      "service": "checkout",
+      "latency_ms": 279.01,
+      "payload_bytes": 4330,
+      "status_code": 200,
+      "anomaly_score": 0.001946029838706731,
+      "is_anomaly": 1,
+      "signal": "High latency"
+    },
+    {
+      "event_id": "evt-01453",
+      "timestamp": "2026-12-12T07:59:00+00:00",
+      "service": "catalog",
+      "latency_ms": 61.23,
+      "payload_bytes": 150444,
+      "status_code": 201,
+      "anomaly_score": 0.00185531636130698,
+      "is_anomaly": 1,
+      "signal": "Large payload"
+    },
+    {
+      "event_id": "evt-01483",
+      "timestamp": "2026-12-07T07:17:00+00:00",
+      "service": "identity",
+      "latency_ms": 51.71,
+      "payload_bytes": 14445,
+      "status_code": 200,
+      "anomaly_score": 0.001470642715193815,
+      "is_anomaly": 1,
+      "signal": "Large payload"
+    },
+    {
+      "event_id": "evt-00097",
+      "timestamp": "2026-12-07T01:18:00+00:00",
+      "service": "catalog",
+      "latency_ms": 47.19,
+      "payload_bytes": 16906,
+      "status_code": 200,
+      "anomaly_score": 0.0012032151705205774,
+      "is_anomaly": 1,
+      "signal": "Unusual combination"
+    }
+  ],
+  "runs": [
+    {
+      "id": 1,
+      "started_at": "2026-12-20T01:51:16+00:00",
+      "source": "incoming.csv",
+      "received": 1524,
+      "accepted": 1504,
+      "rejected": 8,
+      "duplicate": 12
+    }
+  ],
+  "quality": {
+    "received": 1524,
+    "accepted": 1504,
+    "rejected": 8,
+    "duplicate": 12
+  },
+  "rejection_reasons": [
+    {
+      "reason": "invalid_latency",
+      "count": 2
+    },
+    {
+      "reason": "invalid_timestamp",
+      "count": 2
+    },
+    {
+      "reason": "invalid_event_id",
+      "count": 1
+    },
+    {
+      "reason": "invalid_payload",
+      "count": 1
+    },
+    {
+      "reason": "invalid_status",
+      "count": 1
+    },
+    {
+      "reason": "unknown_service",
+      "count": 1
+    }
+  ],
+  "evaluation": {
+    "scope": "Labeled synthetic holdout; not production performance",
+    "count": 1504,
+    "precision": 0.4135,
+    "recall": 0.6719,
+    "f1": 0.5119,
+    "true_positive": 43,
+    "false_positive": 61,
+    "false_negative": 21,
+    "true_negative": 1379
+  },
+  "anomaly_limit": 1000
+}

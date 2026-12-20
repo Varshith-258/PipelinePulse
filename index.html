@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PipelinePulse — service telemetry quality and anomaly monitoring with a reproducible synthetic demo.">
+  <meta name="theme-color" content="#0b111f">
+  <title>PipelinePulse | Data Reliability Monitor</title>
+  <link rel="stylesheet" href="./dashboard.css">
+  <script defer src="./dashboard.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="./" class="brand" aria-label="PipelinePulse home"><span class="brand-icon">P<span>.</span></span><span>Pipeline<span class="accent">Pulse</span></span></a>
+    <nav aria-label="Dashboard sections"><a href="#overview">Overview</a><a href="#anomalies">Anomalies</a><a href="#quality">Quality</a></nav>
+    <a class="repo-link" href="https://github.com/Varshith-258/PipelinePulse">Source code ↗</a>
+  </header>
+  <main>
+    <section class="intro" id="overview">
+      <div>
+        <div class="eyebrow"><span class="status-dot"></span><span id="mode">Loading telemetry…</span></div>
+        <h1>Data reliability monitor</h1>
+        <p>Track service health, detect unusual events, and measure ingestion quality.</p>
+      </div>
+      <div class="controls">
+        <label for="service">Service<select id="service"><option value="all">All services</option></select></label>
+        <button id="refresh" type="button">Refresh data</button>
+      </div>
+    </section>
+    <div id="notice" role="status" aria-live="polite">Loading the telemetry snapshot…</div>
+    <section class="metrics" aria-label="Key service metrics">
+      <article class="metric"><span>Validated events</span><strong id="events">—</strong><small>Unique event records</small></article>
+      <article class="metric"><span>Flagged anomalies</span><strong class="warning" id="flagged">—</strong><small id="flagged-rate">Isolation Forest detections</small></article>
+      <article class="metric"><span>Average latency</span><strong id="latency">—</strong><small>Weighted across selected events</small></article>
+      <article class="metric"><span>Server error rate</span><strong id="error-rate">—</strong><small>HTTP status 5xx</small></article>
+    </section>
+    <section class="overview-grid" aria-label="Telemetry analysis">
+      <article class="panel">
+        <div class="panel-heading"><div><h2>Event volume over time</h2><p>Valid telemetry and flagged anomalies by UTC day.</p></div><div class="legend"><span><i></i>Normal</span><span><i class="warn-key"></i>Flagged</span></div></div>
+        <div id="daily-chart" class="chart" aria-label="Daily event counts"></div>
+        <div class="chart-footer" id="date-range">—</div>
+      </article>
+      <article class="panel">
+        <div class="panel-heading"><div><h2>Service breakdown</h2><p>Anomaly rate across services</p></div></div>
+        <div id="service-breakdown" class="service-breakdown"></div>
+      </article>
+    </section>
+    <section id="anomalies" class="panel anomaly-panel">
+      <div class="panel-heading anomaly-heading"><div><h2>Anomaly explorer <span class="inline-count" id="anomaly-count"></span></h2><p>Higher scores indicate more unusual events. Signals are descriptive, not root-cause claims.</p></div>
+        <button id="export" type="button" class="secondary">Export CSV</button>
+      </div>
+      <div class="filters"><label for="query">Search events<input type="search" id="query" placeholder="Event ID, signal or service"></label><label for="signal">Signal<select id="signal"><option value="all">All signals</option><option>High latency</option><option>Large payload</option><option>Server error</option><option>Unusual combination</option></select></label><label for="sort">Sort by<select id="sort"><option value="score">Anomaly score</option><option value="recent">Newest first</option><option value="latency">Highest latency</option></select></label></div>
+      <div class="table-scroll" tabindex="0" aria-label="Flagged events table"><table>
+        <thead><tr><th>Event ID / UTC</th><th>Service</th><th>Latency</th><th>Payload</th><th>HTTP</th><th>Score</th><th>Signal</th></tr></thead>
+        <tbody id="anomaly-rows"></tbody>
+      </table></div>
+      <div class="pagination"><span id="page-info"></span><div><button id="previous" type="button" class="secondary">Previous</button><button id="next" type="button" class="secondary">Next</button></div></div>
+    </section>
+    <section class="overview-grid" id="quality">
+      <article class="panel">
+        <div class="panel-heading"><div><h2>Ingestion quality</h2><p>All processed batches, independent of service filters.</p></div><span class="tag">CSV → SQLite</span></div>
+        <div class="quality-grid" id="quality-grid"></div>
+        <div class="quality-track" id="quality-track" aria-label="Ingestion outcome breakdown"></div>
+        <h3>Rejected row reasons</h3>
+        <div id="rejection-reasons"></div>
+        <h3>Recent pipeline runs</h3>
+        <div id="runs"></div>
+      </article>
+      <article class="panel">
+        <div class="panel-heading"><div><h2>Model evaluation</h2><p>Independent labeled synthetic holdout. Not production performance.</p></div><span class="tag">ML</span></div>
+        <div id="evaluation"></div>
+        <p class="footnote">Models use log-transformed latency, payload size, and a server-error indicator. A separate normal baseline is used for training; holdout labels are used only for evaluation.</p>
+      </article>
+    </section>
+    <footer><span>PipelinePulse · reproducible engineering demo</span><span>Python · FastAPI · SQLite · scikit-learn <span class="fine-dot">•</span> <a href="https://github.com/Varshith-258">Varshith-258</a></span></footer>
+  </main>
+</body>
+</html>
